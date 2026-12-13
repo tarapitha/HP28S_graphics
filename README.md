@@ -1,3 +1,5 @@
+![HP28S Screenshot](hp28s_lcd.png)
+
 # HP28S_graphics
 Graphics utilities and primitives for HP28S calculator
 
