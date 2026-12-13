@@ -1,0 +1,28 @@
+%%HP: T(3)A(R)F(.);
+@ Draw spiral of square corners
+\<<
+  DO
+    "0<X<1 X=?" 0 DISP { STO M } MENU HALT
+  UNTIL
+    M DUP 0 > SWAP 1 < AND
+  END
+
+  23 MENU CLLCD
+  M 'M' PURGE DUP 1 SWAP -
+  DUP2 * 1.5 SWAP / IP
+  0 DUP 82 DUP 30 DUP 52 DUP
+  \-> m n i b c d e f g k l
+  \<<
+    1 i START
+      l g DUP2 e f DUP2 d c DUP2 k b DUP2
+      16 ROLLD 16 ROLLD
+      LINE LINE LINE LINE
+      m b * n c * +  m c * n f * +
+      m d * n e * +  m e * n l * +
+      m f * n g * +  m g * n b * +
+      m k * n d * +  m l * n k * +
+      'l' STO 'k' STO 'g' STO 'f' STO
+      'e' STO 'd' STO 'c' STO 'b' STO
+    NEXT
+  \>>
+\>>
