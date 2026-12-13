@@ -50,7 +50,7 @@ The result should be ```"CF83"```. If the checksum differs, check carefully that
 
 If the checksum matches, recall the 'LINEHEX' content onto stack and run ASS utility on it. The result should display "System Object"
 over several lines. Save the result into variable 'LINE' and you are good to go. Test it with ```<< CLLCD 0 0 136 31 LINE 0 31 136 0 >>``` .
-'LINEHEX' variable can now be removed if so desired.
+'LINEHEX' variable can be removed if so desired.
 
 The included demo application squares_28s_line.rpl will demonstrate the functionality of the 'LINE'. Type it into your calculator and run.
 When it prompts, input the number greater than 0 and less than 1, for example 0.8 or 0.5 will produce pretty grid,
