@@ -18,7 +18,7 @@ Allowed ranges for the coordinates are 0 &le; X &le; 136 and 0 &le; Y &le; 31
 
 The utility checks for parameter count, for the type of the parameters and for the parameter boundaries.
 
-For installing the line28 on your calculator, use the programs authored by **Christoph Giesselink**
+To install the line28 on your calculator, use the programs authored by **Christoph Giesselink**
 from the [hpmuseum.org](https://www.hpmuseum.org/forum/attachment.php?aid=4529) document.
 
 The following utility from the linked document will calculate the checksum of saved object on your calculator. Save it under name 'CHK' and test it by
