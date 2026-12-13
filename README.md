@@ -13,8 +13,8 @@ The coordinates have to be in the range 0 &le; X &le; 136 and 0 &le; Y &le; 31
 
 The utility checks for number of parameters, the type of the parameters and the parameter boundaries.
 
-Use the programs authored by Christoph Giesselink from the [hpmuseum.org](https://www.hpmuseum.org/forum/attachment.php?aid=4529)
-to install the line28 on your calculator.
+Use the programs authored by **Christoph Giesselink** from the [hpmuseum.org](https://www.hpmuseum.org/forum/attachment.php?aid=4529)
+document to install the line28 on your calculator.
 
 The following utility will calculate the checksum of saved object on your calculator. Save it under name 'CHK' and test it by
 running ```<< 'CHK' CHK >>``` , the result should be ```"1142"```:
@@ -43,7 +43,7 @@ ASS [BE22] for HP28S Rev. 2BB
 >>
 ```
 
-Type the line28.hex content into calculator, save it into 'LINEHEX' variable and run ```<< 'LINEHEX' CHK >>```
+Type the line28.hex content as a string object on your calculator, save it into 'LINEHEX' variable and run ```<< 'LINEHEX' CHK >>```
 The result should be ```"CF83"```. If the result differs, check carefully that the inputted text matches with line28.hex file.
 
 If the checksum matches, recall the 'LINEHEX' content onto stack and run ASS utility on it. The result should display "System Object"
