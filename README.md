@@ -45,13 +45,13 @@ ASS [BE22] for HP28S Rev. 2BB
 >>
 ```
 
-Type the hexedecimal characters from line28.hex, without a whitespace, as a string object, on your calculator. Save it into 'LINEHEX' variable and run ```<< 'LINEHEX' CHK >>```
+Type the hexedecimal characters from [line28.hex](line28.hex), without a whitespace, as a string object, on your calculator. Save it into 'LINEHEX' variable and run ```<< 'LINEHEX' CHK >>```
 The result should be ```"CF83"```. If the checksum differs, check carefully that the inputted text matches with line28.hex file.
 
 If the checksum matches, recall the 'LINEHEX' content onto stack and run ASS utility on it. The result should display "System Object"
 over several lines. Save the result into variable 'LINE' and you are good to go. Test it with ```<< CLLCD 0 0 136 31 LINE 0 31 136 0 >>``` .
 'LINEHEX' variable can be removed if so desired.
 
-The included demo application squares_28s_line.rpl will demonstrate the functionality of the 'LINE'. Type it into your calculator and run.
+The included demo application [squares_28s_line.rpl](squares_28s_line.rpl) will demonstrate the functionality of the 'LINE'. Type it into your calculator and run.
 When it prompts, input the number greater than 0 and less than 1, for example 0.8 or 0.5 will produce pretty grid,
 then press left menu button (M), followed by Shift+1 (CONT) and enjoy the result.
